@@ -1,4 +1,4 @@
-# Máquina de Turing: multiplicação em unário
+# Máquina de Turing: multiplicação
 
 Máquina de Turing de fita única que valida contas no formato `1ᵃX1ᵇ=1ᶜ`.
 Ela aceita a palavra se, e somente se, a × b = c.
